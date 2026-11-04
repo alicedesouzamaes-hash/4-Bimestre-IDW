@@ -4,6 +4,18 @@ const inputServico = document.querySelector("#servico");
 const inputQuantidade = document.querySelector("#quantidade");
 const resultado = document.querySelector("#resultado");
 
+const servicos = [
+  { nome: "Formatação", preco: 120 },
+  { nome: "Limpeza", preco: 80 },
+  { nome: "Instalação", preco: 50 },
+]
+
+for (let i = 0; i < servicos.length; i++) {
+  console.log(servicos[i].nome);
+}
+
+console.log(servicos.length);
+
 formulario.addEventListener("submit", function (event) {
   event.preventDefault();
 
