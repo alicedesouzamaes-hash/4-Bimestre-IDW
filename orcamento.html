@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Introdução Javascript</title>
+    <title>Forma de pagamento</title>
 
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css";
@@ -34,7 +34,7 @@
       <div class="card shadow-sm">
         <div class="card-body p-4">
 
-          <h1 class="h3 mb-3">Simulador de Orçamento</h1>
+          <h1 class="h3 mb-3">Forma de Pagamento</h1>
 
           <form id="formulario" novalidate>
 
@@ -50,30 +50,77 @@
             </div>
 
             <div class="mb-3">
-              <label for="servico" class="form-label">
-                Serviço
-              </label>
-              <select id="servico" class="form-select">
-                <option value="">Selecione um serviço</option>
-                <option value="120">Formatação — R$ 120</option>
-              </select>
-            </div>
-
-            <div class="mb-3">
               <label for="quantidade" class="form-label">
-                Quantidade
+                Quantidade de pratos escolhidos
               </label>
               <input
                 type="number"
                 id="quantidade"
                 class="form-control"
                 min="1"
+                max="9"
                 step="1"
+
               >
             </div>
 
+            <fieldset class="mb-3">
+              <legend class="form-label">
+                Qual(is) prato(s) você vai querer?
+              </legend>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-lasanha" value="Lasanha vegetariana">
+                <label class="form-check-label" for="prato-lasanha">Lasanha vegetariana — R$ 46,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-risoto" value="Risoto de cogumelos">
+                <label class="form-check-label" for="prato-risoto">Risoto de cogumelos — R$ 52,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-moqueca" value="Moqueca de banana-da-terra">
+                <label class="form-check-label" for="prato-moqueca">Moqueca de banana-da-terra — R$ 44,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-curry" value="Curry de grão-de-bico">
+                <label class="form-check-label" for="prato-curry">Curry de grão-de-bico — R$ 39,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-pizza" value="Pizza vegetariana">
+                <label class="form-check-label" for="prato-pizza">Pizza vegetariana — R$ 49,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-pimentao" value="Pimentão recheado">
+                <label class="form-check-label" for="prato-pimentao">Pimentão recheado — R$ 36,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-falafel" value="Falafel com homus">
+                <label class="form-check-label" for="prato-falafel">Falafel com homus — R$ 35,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-quiche" value="Quiche de espinafre">
+                <label class="form-check-label" for="prato-quiche">Quiche de espinafre — R$ 32,00</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="pratos" id="prato-yakisoba" value="Yakisoba vegetariano">
+                <label class="form-check-label" for="prato-yakisoba">Yakisoba vegetariano — R$ 42,00</label>
+              </div>
+            </fieldset>
+
+            <div class="mb-3">
+              <label for="formaPagamento" class="form-label">
+                Forma de pagamento
+              </label>
+              <select id="formaPagamento" class="form-select">
+                <option value="">Selecione uma forma de pagamento</option>
+                <option value="Pix">Pix</option>
+                <option value="Cartão de crédito">Cartão de crédito</option>
+                <option value="Cartão de débito">Cartão de débito</option>
+                <option value="Dinheiro">Dinheiro</option>
+              </select>
+            </div>
+
             <button type="submit" class="btn btn-primary w-100">
-              Calcular orçamento
+              Confirmar pedido
             </button>
           </form>
 
